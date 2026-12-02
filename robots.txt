@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skb-by.github.io/cbr-news-materials/sitemap.xml
